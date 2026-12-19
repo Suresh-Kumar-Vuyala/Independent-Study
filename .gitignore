@@ -1,0 +1,11 @@
+# Large files made when you run the code (keep them out of git)
+02_Small_MT_Model/data/
+**/checkpoints/
+02_Small_MT_Model/results/
+03_Synthetic_Data/synthetic/
+04_RLHF_DPO/prefs/
+05_AI_Safety/safety_report.*
+*.pt
+__pycache__/
+.ipynb_checkpoints/
+.gradio/
